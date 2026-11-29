@@ -51,9 +51,9 @@ JIGLEMA/
 
 ## 6. Integrantes del proyecto
 
-- Integrante 1: [Nombre completo]
-- Integrante 2: [Nombre completo]
-- Integrante 3: [Nombre completo]
+- Integrante 1: Glenda Rosales
+- Integrante 2: Jimena Bolanos
+- Integrante 3: Emmanuel Ramirez
 
 ## 7. Estado del desarrollo
 
