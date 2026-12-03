@@ -35,6 +35,7 @@ El sistema contempla los siguientes módulos:
 - Git y GitHub para el control de versiones.
 - Python para el desarrollo de la aplicación.
 - Power BI para la visualización y análisis de información.
+- Inteligencia Artificial para el diseño y mejora de la base de datos. Generando un avance mas rápido y una base de datos consistente y segura
 
 ## 5. Estructura del repositorio
 
@@ -75,6 +76,5 @@ El desarrollo se organiza mediante scripts SQL, documentación técnica, pruebas
 
 Los avances se registran mediante Git y GitHub para mantener un historial de cambios y facilitar la colaboración entre los integrantes.
 
----
 
 **JIGLEMA — Proyecto académico de análisis de datos y gestión de comercio electrónico.**
