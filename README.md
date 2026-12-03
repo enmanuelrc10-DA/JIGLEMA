@@ -2,7 +2,8 @@
 ### Sistema de gestión para un comercio electrónico de ropa
 
 <p align="center">
-  <img src="img/logo-jiglema.png" alt="Logo JIGLEMA" width="300">
+  <img src="img/Jiglema_ Moda Tropical Costarricense.png" alt="Logo JIGLEMA" width="300">
+
 </p>
 
 ## 1. Descripción del proyecto
