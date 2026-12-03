@@ -2,7 +2,7 @@
 ### Sistema de gestión para un comercio electrónico de ropa
 
 <p align="center">
-  <img src="img/Jiglema_%20Moda%20Tropical%20Costarricense.png"
+  <img src="./SQL/Jiglema_%20Moda%20Tropical%20Costarricense.png"
        alt="Logo JIGLEMA"
        width="350">
 </p>
