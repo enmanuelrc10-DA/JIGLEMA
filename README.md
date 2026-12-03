@@ -1,6 +1,10 @@
 # JIGLEMA
 ### Sistema de gestión para un comercio electrónico de ropa
 
+<p align="center">
+  <img src="img/logo-jiglema.png" alt="Logo JIGLEMA" width="300">
+</p>
+
 ## 1. Descripción del proyecto
 
 JIGLEMA es un proyecto académico que consiste en el diseño y desarrollo de una base de datos relacional para un comercio electrónico dedicado a la venta de ropa, calzado y accesorios de diferentes marcas.
