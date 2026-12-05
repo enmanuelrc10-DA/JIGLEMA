@@ -1,0 +1,37 @@
+name: Validacion real SQL Server - Punto 2
+
+on:
+  push:
+    branches: [glenda/reportes-comerciales]
+    paths:
+      - 'SQL/SQL_Server/**'
+      - '.github/workflows/validacion-sql.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sql-server:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      # Activar solo tras aceptar la licencia Microsoft Developer (no produccion).
+      ACCEPT_EULA: 'Y'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Dependencias de exportacion
+        run: python -m pip install pymssql==2.3.13 reportlab==4.4.10
+      - name: Ejecutar esquema, carga, reportes y pruebas en SQL Server 2019
+        run: python SQL/SQL_Server/08_validacion_sqlserver.py
+      - name: Conservar evidencia incluso si falla SQL
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: JIGLEMA-ejecucion-SQL-${{ github.run_number }}
+          path: Ejecucion_SQL/
+          if-no-files-found: error
+          retention-days: 30
