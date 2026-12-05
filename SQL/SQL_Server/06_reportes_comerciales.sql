@@ -1,6 +1,6 @@
 /*
 PROYECTO II - JIGLEMA | Punto 2: reportes comerciales R1-R10
-Componente asignado a Glenda Rosales Montero. Desarrollo con asistencia IA.
+Reportes comerciales y analisis de ventas, inventario y rentabilidad.
 Destino: SQL Server 2019. Dependencias: scripts 01-05 del repositorio.
 Instala UNICAMENTE diez SP y un rol de lectura; no cambia tablas, vistas,
 datos ni los SP de otros integrantes. CREATE OR ALTER permite reinstalar.
