@@ -1,33 +1,36 @@
 # Estado de validación · Punto 2
 
-**Este documento no acredita una ejecución de SQL Server.**
+**Ejecución real completada: PASS.**
 
-| Actividad | Estado real |
+- Motor: Microsoft SQL Server 2019 Developer, 15.0.4510.2, Linux x64.
+- Fecha: 5 de diciembre de 2026, 00:44:20–00:44:41, Costa Rica (06:44 UTC).
+- Commit ejecutado: `5ef814ef9ccf40e955d6f14cc2bfc75b17f27957`.
+- [Registro verificable de GitHub Actions #2](https://github.com/enmanuelrc10-DA/JIGLEMA/actions/runs/47490457220).
+- [Paquete original de Actions](https://github.com/enmanuelrc10-DA/JIGLEMA/actions/runs/47490457220/artifacts/15919658943).
+- Copia permanente en esta rama: `Evidencias/JIGLEMA-ejecucion-SQL-2.zip`.
+- SHA256 ZIP: `7d47e8698e4d98abc87bb01fcc3f29a6568e66421f48e350e9b91c19b20320dd`.
+
+| Comprobación | Resultado observado |
 |---|---|
-| Revisión del enunciado, scripts 01–05 y chat compartido | Realizada. |
-| Diez procedimientos R1–R10 | Escritos; pendientes de instalación y ejecución en SQL Server. |
-| Conservación de contribuciones ajenas | Verificada por comparación binaria con la copia ZIP recibida de GitHub. |
-| Revisión estática | Estructura de lotes, delimitadores, diez SP, permisos y dependencias revisados. No equivale a compilación T-SQL. |
-| Referencia independiente de carga | Calculada desde 05 con Decimal; coincide con 31 pedidos, 112 líneas, 175 unidades y 7.231,13 de ingreso. |
-| Costo y utilidad esperados | 4.027,84 y 3.203,29 respectivamente, calculados fuera de SQL Server. |
-| Script de pruebas de la carga | Preparado. No ejecutado en SQL Server. |
-| Fixtures de casos límite | Preparados con ROLLBACK. No ejecutados en SQL Server. |
-| Rendimiento y permisos de usuario | Pendiente medir en SQL Server. |
-| Dos exportaciones reales CSV | Pendientes. No se entregan CSV simulados como evidencia. |
-| Pedido PDF desde cliente SQL | Pendiente. |
-| Publicación en GitHub | Consultar la rama `glenda/reportes-comerciales` y su propuesta de integración; ejecución SQL todavía pendiente. |
+| Scripts originales 01–05 | Ejecutados en una base aislada; archivos conservados sin cambios. |
+| Diez SP R1–R10 y ejemplos EXEC | Instalados y ejecutados correctamente. |
+| Conciliación y parámetros (07) | 13 grupos PASS, incluidos los diez reportes y 11 parámetros inválidos rechazados. |
+| Casos límite (07b) | PASS: producto/SKU, envío, pérdida bruta, fin de día, diciembre/enero, estados y precios históricos. ROLLBACK confirmó 36 pedidos originales. |
+| Rol de reportes | Los diez SP ejecutados como usuario sin login con solo el rol; SELECT directo a CLIENTES denegado (229); usuario temporal eliminado. |
+| Integridad de base | DBCC CHECKDB terminó sin errores. |
+| Exportaciones reales | CSV R1–R10; R4 contiene 12 filas; R7 contiene 43. PDF del pedido 1 desde las cuatro salidas reales del SP operativo. |
+| Respaldo | `JIGLEMA_validada.bak`; BACKUP WITH CHECKSUM y RESTORE VERIFYONLY WITH CHECKSUM correctos. |
+| Lecturas y tiempos | R2/R7 capturados en `08_permisos_e_IO.log`; sin planes reales ni ensayo de volumen. |
+| Auditoría de descarga | ZIP, todas las evidencias y todos los SQL cotejados contra sus SHA256. |
 
-## Registro que debe completarse al ejecutar
+## Cifras conciliadas con las salidas del motor
 
-Guardar la salida de `07_pruebas_reportes.sql`, incluyendo FechaEjecucion, BaseDatos, VersionSQLServer, Caso, Esperado, Obtenido y Resultado. Si hay error, conservar el mensaje y corregir antes de marcar la prueba como superada.
+31 pedidos válidos, 175 unidades; ingreso neto **7.231,13**, costo histórico **4.027,84** y utilidad bruta **3.203,29**, en unidades monetarias. Los 36 pedidos totales incluyen cinco cancelados. No se asigna moneda porque el modelo no la define.
 
-Para 07b, guardar el resultado de cada comprobación y la confirmación de ROLLBACK y de 36 pedidos originales. Las entradas artificiales están limitadas a una copia de pruebas. No son nuevas operaciones del comercio.
+## Contenido del paquete
 
-Archivos reales por adjuntar después de ejecutar:
+`resultado.json` identifica fecha, motor, commit, run, EXEC, filas y SHA256. Los `.log` conservan la salida original de cada etapa, incluidas las pruebas 07/07b, permisos/IO e integridad y verificación del respaldo. Se incluyen diez CSV de reportes, cuatro CSV del pedido, `pedido_1.pdf`, el `.bak` y el log del servidor.
 
-- `validacion_SQL_Server.txt`: salida original completa de 07 y 07b, con fecha y versión.
-- `R4_evolucion_mensual_2026.csv`: doce filas y encabezados.
-- `R7_rentabilidad_2026.csv`: cuarenta y tres filas y encabezados, si la carga no cambió.
-- `pedido_1.pdf`: encabezado y líneas del pedido, exportado o impreso desde cliente SQL.
+El primer intento falló con Msg 1934 durante la carga por QUOTED_IDENTIFIER. Se corrigió la conexión del ejecutor con `sqlcmd -I`; no se editaron los scripts del compañero. La advertencia de eliminación de NULL en agregados se conserva y no impidió ninguna comprobación.
 
-Para integrar la contribución: crear una rama como `glenda/reportes-comerciales`, agregar solo los archivos nuevos de este componente y proponer su integración mediante Pull Request. No reemplazar 06 o 07 de otro integrante si aparecen después; conservar nombres separados y resolver la integración con el estado más reciente.
+El motor de pruebas fue temporal y no estuvo conectado a la computadora del compañero. El respaldo fue verificado, pero no restaurado después en el equipo de Glenda. Para restaurarlo en otro SQL Server, seguir la sección 10 del README y utilizar una base nueva.
