@@ -39,7 +39,7 @@ def run(args, **kwargs):
 
 def sqlcmd(label, *, file=None, query=None):
     args = ['docker', 'exec', '-e', 'SQLCMDPASSWORD', CONTAINER, CMD,
-            '-S', 'localhost', '-U', 'sa', '-C', '-b', '-r', '1', '-w', '65535']
+            '-S', 'localhost', '-U', 'sa', '-C', '-I', '-b', '-r', '1', '-w', '65535']
     args += ['-i', '/scripts/' + file] if file else ['-Q', query]
     print('Ejecutando: ' + label, flush=True)
     with (OUT / (label + '.log')).open('w', encoding='utf-8') as log:
@@ -136,6 +136,7 @@ DBCC CHECKDB(JIGLEMA) WITH NO_INFOMSGS;
     conn = pymssql.connect(server='127.0.0.1', user='sa', password=PASSWORD,
                            database='JIGLEMA', autocommit=True)
     cursor = conn.cursor()
+    cursor.execute('SET QUOTED_IDENTIFIER ON;')
     cursor.execute('SELECT @@VERSION, SYSDATETIMEOFFSET(), DB_NAME();')
     version, timestamp, database = cursor.fetchone()
     status.update({'motor': version, 'fecha_servidor': str(timestamp), 'base_datos': database})
