@@ -1,0 +1,36 @@
+{
+  "origen": "https://github.com/enmanuelrc10-DA/JIGLEMA",
+  "commit_base": "416f0857d51f10b038aa3c6620f7432d430c0a30",
+  "originales_verificados": 18,
+  "estado_sql_server": "PENDIENTE: no hay ejecucion en motor",
+  "archivos": [
+    {
+      "ruta": "Documentacion/README_reportes.md",
+      "sha256": "1a4fda0eea6727b7bd3a678a8a7eb9a002f198f2d40a8ca7e98b7a63137bd922"
+    },
+    {
+      "ruta": "Documentacion/referencia_carga_05.json",
+      "sha256": "fd28335d7e751781b432019ffab2ca54b8e664dd73f3902b70f21872f1b0e79f"
+    },
+    {
+      "ruta": "Evidencias/ESTADO_VALIDACION.md",
+      "sha256": "ed0a939c499a55307f3b28d52f8b0720c9961423fac63aef838a325e9b2931f4"
+    },
+    {
+      "ruta": "SQL/SQL_Server/06_reportes_comerciales.sql",
+      "sha256": "02df70690c3fbd3ef7574cacb5d9d10e4aba6cfea97f828843a841dcac396f1e"
+    },
+    {
+      "ruta": "SQL/SQL_Server/07_pruebas_reportes.sql",
+      "sha256": "2318fefd6ed716b969596d5b8604f2c848e52fabfee571c660afe28ffee2fe60"
+    },
+    {
+      "ruta": "SQL/SQL_Server/07b_casos_limite_reportes.sql",
+      "sha256": "9e289028089f6ab3fac9b2ac3e2b9336ca3a13b5199bffc78558f07d456308b7"
+    },
+    {
+      "ruta": "SQL/SQL_Server/07c_ejemplos_EXEC_reportes.sql",
+      "sha256": "fefd896e2cee7ffbe1d84e3504ead4f1774b95de5a2383222acf1b280d07a9f3"
+    }
+  ]
+}
