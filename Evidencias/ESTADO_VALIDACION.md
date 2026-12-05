@@ -31,6 +31,6 @@
 
 `resultado.json` identifica fecha, motor, commit, run, EXEC, filas y SHA256. Los `.log` conservan la salida original de cada etapa, incluidas las pruebas 07/07b, permisos/IO e integridad y verificación del respaldo. Se incluyen diez CSV de reportes, cuatro CSV del pedido, `pedido_1.pdf`, el `.bak` y el log del servidor.
 
-El primer intento falló con Msg 1934 durante la carga por QUOTED_IDENTIFIER. Se corrigió la conexión del ejecutor con `sqlcmd -I`; no se editaron los scripts del compañero. La advertencia de eliminación de NULL en agregados se conserva y no impidió ninguna comprobación.
+El primer intento falló con Msg 1934 durante la carga por QUOTED_IDENTIFIER. Se corrigió la conexión del ejecutor con `sqlcmd -I`; no se editaron los scripts del módulo operativo. La advertencia de eliminación de NULL en agregados se conserva y no impidió ninguna comprobación.
 
-El motor de pruebas fue temporal y no estuvo conectado a la computadora del compañero. El respaldo fue verificado, pero no restaurado después en el equipo de Glenda. Para restaurarlo en otro SQL Server, seguir la sección 10 del README y utilizar una base nueva.
+El motor de pruebas fue temporal y no estuvo conectado a la computadora del módulo operativo. El respaldo fue verificado, pero no restaurado después en el equipo local. Para restaurarlo en otro SQL Server, seguir la sección 10 del README y utilizar una base nueva.
