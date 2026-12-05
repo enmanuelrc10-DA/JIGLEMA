@@ -2,7 +2,7 @@
 
 Componente asignado a **Glenda Rosales Montero**, desarrollado con asistencia de IA. Se integra con la tienda de ropa, calzado y accesorios del equipo.
 
-**Estado: desarrollo y comprobación independiente preparados; ejecución en SQL Server pendiente.** No se han obtenido planes de ejecución, tiempos, resultados T-SQL ni exportaciones desde SQL Server. Los valores numéricos de este documento son **resultados esperados**, calculados desde el script 05 con aritmética decimal independiente. Deben contrastarse con los resultados reales antes de entregar.
+**Estado: ejecutado y validado en Microsoft SQL Server 2019 Developer el 5 de diciembre de 2026.** La [ejecución real #2](https://github.com/enmanuelrc10-DA/JIGLEMA/actions/runs/47490457220) terminó correctamente sobre el commit `5ef814ef9ccf40e955d6f14cc2bfc75b17f27957`. Los resultados T-SQL coincidieron con la referencia independiente. Se generaron CSV de R1–R10, PDF del pedido 1, registros y respaldo `.bak` con CHECKSUM y RESTORE VERIFYONLY. Consultar `Evidencias/ESTADO_VALIDACION.md` y el ZIP de evidencias. Se capturaron lecturas y tiempos de R2/R7; no se capturaron planes de ejecución ni se realizaron pruebas de volumen.
 
 ## 1. Alcance e integración
 
@@ -37,7 +37,7 @@ En DBeaver, la conexión debe ser **SQL Server**, no PostgreSQL. Ejecutar como s
 
 ## 3. Reportes, EXEC y resultados esperados
 
-Todos los ejemplos siguientes suponen la carga 05 original, sin operaciones posteriores. Los números no son resultados ya ejecutados.
+Todos los ejemplos siguientes suponen la carga 05 original, sin operaciones posteriores. Sus cifras se calcularon de forma independiente y posteriormente se confirmaron mediante la ejecución real #2. Los CSV y logs del paquete de evidencias contienen las salidas del motor.
 
 ### R1 · Top 5 clientes
 
@@ -199,8 +199,8 @@ Salida: `IdPedido`, `IdCliente` INT, `Cliente` VARCHAR(150), `FechaPedido` DATET
 | Resultado matricial | R2, agregación condicional por categoría. |
 | Diez SP identificados | `usp_R1_...` hasta `usp_R10_...`. |
 | EXEC y resultado esperado por reporte | Secciones anteriores y archivo 07c. |
-| Dos reportes exportados | Pendiente obtener CSV reales de R4 y R7. |
-| Pedido PDF o impresión | Pendiente ejecutar el SP operativo existente e imprimir/exportar desde cliente SQL. |
+| Dos reportes exportados | CSV reales de R4 (12 filas) y R7 (43 filas), además de R1–R10, en el paquete de evidencias. |
+| Pedido PDF o impresión | `pedido_1.pdf`, generado por el cliente Python desde las cuatro salidas reales de `usp_Pedido_Obtener`. |
 
 ## 5. Pruebas y evidencia
 
@@ -215,7 +215,7 @@ Pruebas cruzadas centrales: sumas R2 = R3 = R4 = R7; R4 cuenta 31 pedidos válid
 
 ## 6. Exportaciones desde el cliente SQL
 
-No se programan exportaciones porque el enunciado no lo exige.
+Las exportaciones entregadas fueron generadas automáticamente por el cliente Python `08_validacion_sqlserver.py`, leyendo directamente los resultados de los EXEC en SQL Server. El PDF conserva los cuatro conjuntos de resultados del SP operativo. No se modifica el procedimiento del compañero. Para repetir la exportación manualmente:
 
 - **R4:** ejecutar solo su EXEC en 07c. En la cuadrícula de resultados de DBeaver, usar Exportar datos → CSV, incluir encabezados y conservar fechas/montos sin símbolos. Guardar como `Evidencias/R4_evolucion_mensual_2026.csv`.
 - **R7:** repetir para `R7_rentabilidad_2026.csv`.
@@ -238,7 +238,7 @@ Se crea `rol_reportes_comerciales` con EXECUTE únicamente sobre estos diez SP. 
 - **Procedimiento:** R4. Mostrar calendario completo, ventas netas, pedidos únicos y ticket NULL cuando no hay pedidos. Cambiar @Anio=2025: doce filas en cero, ticket NULL.
 - **Consulta analítica:** R9. Mostrar marzo y abril; explicar base cero y por qué LAG debe tener meses sin ventas y diciembre del año anterior.
 - R6 repone hasta el mínimo, no hasta una cantidad objetivo inventada. R7 es utilidad bruta. R5 agrupa tallas y colores. R8 distingue nunca de período.
-- No afirmar que el conjunto original está ejecutado por haberlo recibido en GitHub. El chat compartido reconoce comprobaciones estructurales y simulación externa; la ejecución debe verificarse.
+- La ejecución acreditada corresponde al commit y entorno identificados en `resultado.json`; no acredita instalaciones posteriores del equipo ni nuevas versiones de los scripts. Se preservan los originales 01–05. El primer intento real falló por QUOTED_IDENTIFIER; la opción `sqlcmd -I` resolvió la configuración de conexión sin editar esos scripts.
 - La vigencia de promociones de 05 depende de la fecha actual aunque sus pedidos sean históricos. Los reportes respetan los descuentos ya guardados; revisar esa coherencia con el responsable de la carga, sin alterar componentes ajenos.
 - El modelo no guarda moneda ni fecha de vigencia de marcas/categorías. Estos reportes no inventan esos atributos.
 
@@ -251,3 +251,13 @@ Documentación oficial de Microsoft consultada para la implementación:
 - [sp_executesql](https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-executesql-transact-sql?view=sql-server-ver15)
 - [LAG](https://learn.microsoft.com/en-us/sql/t-sql/functions/lag-transact-sql?view=sql-server-ver15)
 - [NULLIF](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/nullif-transact-sql?view=sql-server-ver15)
+
+## 10. Cómo abrir la entrega validada
+
+Descargar `Evidencias/JIGLEMA-ejecucion-SQL-2.zip` y extraerlo. `JIGLEMA_validada.bak` es la base ya creada y cargada, con los diez reportes instalados. Los `.sql` siguen siendo el código fuente; los `.log` y `.csv` son la evidencia de sus ejecuciones.
+
+Para abrir el respaldo se necesita un motor Microsoft SQL Server 2019 o posterior. Desde SSMS: Bases de datos → Restaurar base de datos → Dispositivo → seleccionar el `.bak`; usar un nombre nuevo como `JIGLEMA_Glenda_Validada`, ajustar las rutas de archivos al servidor y no sobrescribir la base compartida. Desde DBeaver, conectarse al mismo motor y abrir la base restaurada. El `.bak` no se abre como documento de texto ni se importa en PostgreSQL.
+
+Para reconstruir en otra copia, ejecutar los scripts 01–07c en el orden del ejecutor. Con `sqlcmd` utilizar `-I -b` (QUOTED_IDENTIFIER activado y parada ante errores). El script 01 elimina JIGLEMA: solo ejecutar en un entorno aislado. Los fixtures de 07b hacen ROLLBACK, aunque pueden dejar huecos en IDENTITY.
+
+El respaldo pasó RESTORE VERIFYONLY WITH CHECKSUM; no se efectuó una restauración adicional en la computadora de Glenda. DBCC CHECKDB terminó sin errores. Los tiempos de esta carga pequeña no predicen rendimiento en producción. La advertencia de agregado de NULL observada se conserva en los logs y no representa un error de ejecución.
