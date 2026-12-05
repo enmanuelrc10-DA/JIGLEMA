@@ -6,7 +6,7 @@
   "archivos": [
     {
       "ruta": "Documentacion/README_reportes.md",
-      "sha256": "c6956f079f4c2e6f73f693ba41509a94a437e2a756eb01124c2c175626cba041"
+      "sha256": "be967bd450975dcc231f830fb0a12a5688a9794ce4f1d273d3e1d39a35a8ab54"
     },
     {
       "ruta": "Documentacion/referencia_carga_05.json",
@@ -14,11 +14,11 @@
     },
     {
       "ruta": "Evidencias/ESTADO_VALIDACION.md",
-      "sha256": "42028f732f5dd8ad114f03b78d49274c97fbaa980983f37b1cbd39fbb0eef6b6"
+      "sha256": "c15d8fa57baac11dbb688c986f8871ca6b1c543224868c3d6807c6fb51b17f82"
     },
     {
       "ruta": "SQL/SQL_Server/06_reportes_comerciales.sql",
-      "sha256": "02df70690c3fbd3ef7574cacb5d9d10e4aba6cfea97f828843a841dcac396f1e"
+      "sha256": "2e447c92e20f3d5f1188b377506b23d19f50b24f5cb3711ae08f8c3fe874937d"
     },
     {
       "ruta": "SQL/SQL_Server/07_pruebas_reportes.sql",

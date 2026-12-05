@@ -1,6 +1,6 @@
 # JIGLEMA · Punto 2: diez reportes comerciales
 
-Componente asignado a **Glenda Rosales Montero**, desarrollado con asistencia de IA. Se integra con la tienda de ropa, calzado y accesorios del equipo.
+Este componente contiene los diez reportes comerciales de la tienda de ropa, calzado y accesorios del proyecto.
 
 **Estado: ejecutado y validado en Microsoft SQL Server 2019 Developer el 5 de diciembre de 2026.** La [ejecución real #2](https://github.com/enmanuelrc10-DA/JIGLEMA/actions/runs/47490457220) terminó correctamente sobre el commit `5ef814ef9ccf40e955d6f14cc2bfc75b17f27957`. Los resultados T-SQL coincidieron con la referencia independiente. Se generaron CSV de R1–R10, PDF del pedido 1, registros y respaldo `.bak` con CHECKSUM y RESTORE VERIFYONLY. Consultar `Evidencias/ESTADO_VALIDACION.md` y el ZIP de evidencias. Se capturaron lecturas y tiempos de R2/R7; no se capturaron planes de ejecución ni se realizaron pruebas de volumen.
 
@@ -215,7 +215,7 @@ Pruebas cruzadas centrales: sumas R2 = R3 = R4 = R7; R4 cuenta 31 pedidos válid
 
 ## 6. Exportaciones desde el cliente SQL
 
-Las exportaciones entregadas fueron generadas automáticamente por el cliente Python `08_validacion_sqlserver.py`, leyendo directamente los resultados de los EXEC en SQL Server. El PDF conserva los cuatro conjuntos de resultados del SP operativo. No se modifica el procedimiento del compañero. Para repetir la exportación manualmente:
+Las exportaciones entregadas fueron generadas automáticamente por el cliente Python `08_validacion_sqlserver.py`, leyendo directamente los resultados de los EXEC en SQL Server. El PDF conserva los cuatro conjuntos de resultados del SP operativo. No se modifica el procedimiento del módulo operativo. Para repetir la exportación manualmente:
 
 - **R4:** ejecutar solo su EXEC en 07c. En la cuadrícula de resultados de DBeaver, usar Exportar datos → CSV, incluir encabezados y conservar fechas/montos sin símbolos. Guardar como `Evidencias/R4_evolucion_mensual_2026.csv`.
 - **R7:** repetir para `R7_rentabilidad_2026.csv`.
@@ -256,8 +256,8 @@ Documentación oficial de Microsoft consultada para la implementación:
 
 Descargar `Evidencias/JIGLEMA-ejecucion-SQL-2.zip` y extraerlo. `JIGLEMA_validada.bak` es la base ya creada y cargada, con los diez reportes instalados. Los `.sql` siguen siendo el código fuente; los `.log` y `.csv` son la evidencia de sus ejecuciones.
 
-Para abrir el respaldo se necesita un motor Microsoft SQL Server 2019 o posterior. Desde SSMS: Bases de datos → Restaurar base de datos → Dispositivo → seleccionar el `.bak`; usar un nombre nuevo como `JIGLEMA_Glenda_Validada`, ajustar las rutas de archivos al servidor y no sobrescribir la base compartida. Desde DBeaver, conectarse al mismo motor y abrir la base restaurada. El `.bak` no se abre como documento de texto ni se importa en PostgreSQL.
+Para abrir el respaldo se necesita un motor Microsoft SQL Server 2019 o posterior. Desde SSMS: Bases de datos → Restaurar base de datos → Dispositivo → seleccionar el `.bak`; usar un nombre nuevo como `JIGLEMA_Validada`, ajustar las rutas de archivos al servidor y no sobrescribir la base compartida. Desde DBeaver, conectarse al mismo motor y abrir la base restaurada. El `.bak` no se abre como documento de texto ni se importa en PostgreSQL.
 
 Para reconstruir en otra copia, ejecutar los scripts 01–07c en el orden del ejecutor. Con `sqlcmd` utilizar `-I -b` (QUOTED_IDENTIFIER activado y parada ante errores). El script 01 elimina JIGLEMA: solo ejecutar en un entorno aislado. Los fixtures de 07b hacen ROLLBACK, aunque pueden dejar huecos en IDENTITY.
 
-El respaldo pasó RESTORE VERIFYONLY WITH CHECKSUM; no se efectuó una restauración adicional en la computadora de Glenda. DBCC CHECKDB terminó sin errores. Los tiempos de esta carga pequeña no predicen rendimiento en producción. La advertencia de agregado de NULL observada se conserva en los logs y no representa un error de ejecución.
+El respaldo pasó RESTORE VERIFYONLY WITH CHECKSUM; no se efectuó una restauración adicional en el equipo local. DBCC CHECKDB terminó sin errores. Los tiempos de esta carga pequeña no predicen rendimiento en producción. La advertencia de agregado de NULL observada se conserva en los logs y no representa un error de ejecución.
