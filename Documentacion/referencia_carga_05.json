@@ -1,0 +1,373 @@
+{
+  "advertencia": "REFERENCIA INDEPENDIENTE: calculada desde el script 05 con Python Decimal; NO es evidencia de ejecucion T-SQL.",
+  "pedidos": 36,
+  "pedidos_validos": 31,
+  "lineas_validas": 112,
+  "unidades": 175,
+  "ventas": "7231.13",
+  "costo": "4027.84",
+  "utilidad": "3203.29",
+  "R1": [
+    {
+      "id": 7,
+      "cliente": "Paola Andrea Herrera Cruz",
+      "monto": "746.00",
+      "pedidos": 2,
+      "productos": 7
+    },
+    {
+      "id": 12,
+      "cliente": "Roberto Carlos Zuniga Leiva",
+      "monto": "704.50",
+      "pedidos": 2,
+      "productos": 8
+    },
+    {
+      "id": 16,
+      "cliente": "Gabriel Esteban Acuna Porras",
+      "monto": "696.00",
+      "pedidos": 2,
+      "productos": 9
+    },
+    {
+      "id": 6,
+      "cliente": "Luis Diego Campos Vega",
+      "monto": "622.00",
+      "pedidos": 3,
+      "productos": 14
+    },
+    {
+      "id": 1,
+      "cliente": "Maria Fernanda Solano Rojas",
+      "monto": "590.50",
+      "pedidos": 3,
+      "productos": 6
+    }
+  ],
+  "R3_filas": 120,
+  "R4": [
+    {
+      "mes": "2026-01-01",
+      "ventas": "399.50",
+      "pedidos": 3,
+      "ticket": "133.1667"
+    },
+    {
+      "mes": "2026-02-01",
+      "ventas": "469.50",
+      "pedidos": 1,
+      "ticket": "469.5000"
+    },
+    {
+      "mes": "2026-03-01",
+      "ventas": "0",
+      "pedidos": 0,
+      "ticket": null
+    },
+    {
+      "mes": "2026-04-01",
+      "ventas": "545.50",
+      "pedidos": 2,
+      "ticket": "272.7500"
+    },
+    {
+      "mes": "2026-05-01",
+      "ventas": "1056.00",
+      "pedidos": 4,
+      "ticket": "264.0000"
+    },
+    {
+      "mes": "2026-06-01",
+      "ventas": "741.00",
+      "pedidos": 3,
+      "ticket": "247.0000"
+    },
+    {
+      "mes": "2026-07-01",
+      "ventas": "1021.50",
+      "pedidos": 4,
+      "ticket": "255.3750"
+    },
+    {
+      "mes": "2026-08-01",
+      "ventas": "410.00",
+      "pedidos": 2,
+      "ticket": "205.0000"
+    },
+    {
+      "mes": "2026-09-01",
+      "ventas": "1271.50",
+      "pedidos": 4,
+      "ticket": "317.8750"
+    },
+    {
+      "mes": "2026-10-01",
+      "ventas": "902.00",
+      "pedidos": 4,
+      "ticket": "225.5000"
+    },
+    {
+      "mes": "2026-11-01",
+      "ventas": "414.63",
+      "pedidos": 4,
+      "ticket": "103.6575"
+    },
+    {
+      "mes": "2026-12-01",
+      "ventas": "0",
+      "pedidos": 0,
+      "ticket": null
+    }
+  ],
+  "R5_unidades": [
+    {
+      "id": 17,
+      "producto": "Jean Recto Clasico",
+      "unidades": 11,
+      "ingreso": "517.00",
+      "costo": "335.50",
+      "utilidad": "181.50"
+    },
+    {
+      "id": 12,
+      "producto": "Pantalon Cargo Utility",
+      "unidades": 10,
+      "ingreso": "435.00",
+      "costo": "244.90",
+      "utilidad": "190.10"
+    },
+    {
+      "id": 7,
+      "producto": "Camisa Oxford Slim",
+      "unidades": 8,
+      "ingreso": "144.28",
+      "costo": "92.16",
+      "utilidad": "52.12"
+    },
+    {
+      "id": 48,
+      "producto": "Bolso Bandolera",
+      "unidades": 7,
+      "ingreso": "196.00",
+      "costo": "114.45",
+      "utilidad": "81.55"
+    },
+    {
+      "id": 32,
+      "producto": "Chaqueta Cortaviento",
+      "unidades": 7,
+      "ingreso": "518.00",
+      "costo": "297.36",
+      "utilidad": "220.64"
+    },
+    {
+      "id": 31,
+      "producto": "Chaqueta Denim Clasica",
+      "unidades": 7,
+      "ingreso": "374.50",
+      "costo": "195.86",
+      "utilidad": "178.64"
+    },
+    {
+      "id": 33,
+      "producto": "Chaqueta Bomber Ligera",
+      "unidades": 6,
+      "ingreso": "369.00",
+      "costo": "191.16",
+      "utilidad": "177.84"
+    },
+    {
+      "id": 18,
+      "producto": "Jean Skinny Elastico",
+      "unidades": 6,
+      "ingreso": "294.00",
+      "costo": "187.26",
+      "utilidad": "106.74"
+    },
+    {
+      "id": 8,
+      "producto": "Camisa Cuadros Franela",
+      "unidades": 5,
+      "ingreso": "150.00",
+      "costo": "95.85",
+      "utilidad": "54.15"
+    },
+    {
+      "id": 9,
+      "producto": "Camisa Guayabera",
+      "unidades": 5,
+      "ingreso": "107.50",
+      "costo": "66.10",
+      "utilidad": "41.40"
+    }
+  ],
+  "R5_ingresos": [
+    {
+      "id": 32,
+      "producto": "Chaqueta Cortaviento",
+      "unidades": 7,
+      "ingreso": "518.00",
+      "costo": "297.36",
+      "utilidad": "220.64"
+    },
+    {
+      "id": 17,
+      "producto": "Jean Recto Clasico",
+      "unidades": 11,
+      "ingreso": "517.00",
+      "costo": "335.50",
+      "utilidad": "181.50"
+    },
+    {
+      "id": 12,
+      "producto": "Pantalon Cargo Utility",
+      "unidades": 10,
+      "ingreso": "435.00",
+      "costo": "244.90",
+      "utilidad": "190.10"
+    },
+    {
+      "id": 31,
+      "producto": "Chaqueta Denim Clasica",
+      "unidades": 7,
+      "ingreso": "374.50",
+      "costo": "195.86",
+      "utilidad": "178.64"
+    },
+    {
+      "id": 42,
+      "producto": "Zapato Casual Cuero",
+      "unidades": 5,
+      "ingreso": "372.50",
+      "costo": "211.95",
+      "utilidad": "160.55"
+    },
+    {
+      "id": 33,
+      "producto": "Chaqueta Bomber Ligera",
+      "unidades": 6,
+      "ingreso": "369.00",
+      "costo": "191.16",
+      "utilidad": "177.84"
+    },
+    {
+      "id": 22,
+      "producto": "Vestido Camisero Lino",
+      "unidades": 5,
+      "ingreso": "345.00",
+      "costo": "181.45",
+      "utilidad": "163.55"
+    },
+    {
+      "id": 18,
+      "producto": "Jean Skinny Elastico",
+      "unidades": 6,
+      "ingreso": "294.00",
+      "costo": "187.26",
+      "utilidad": "106.74"
+    },
+    {
+      "id": 38,
+      "producto": "Sudadera Zip Deportiva",
+      "unidades": 5,
+      "ingreso": "272.50",
+      "costo": "152.35",
+      "utilidad": "120.15"
+    },
+    {
+      "id": 36,
+      "producto": "Sudadera Capucha Basica",
+      "unidades": 5,
+      "ingreso": "222.50",
+      "costo": "111.70",
+      "utilidad": "110.80"
+    }
+  ],
+  "R6": [
+    {
+      "sku": "SUD01-GRI-XXL",
+      "stock": 0,
+      "minimo": 8,
+      "faltante": 8,
+      "costo_reposicion": "178.72"
+    },
+    {
+      "sku": "VES04-NEG-XS",
+      "stock": 1,
+      "minimo": 8,
+      "faltante": 7,
+      "costo_reposicion": "198.94"
+    },
+    {
+      "sku": "CAM01-ROJ-XS",
+      "stock": 0,
+      "minimo": 5,
+      "faltante": 5,
+      "costo_reposicion": "53.85"
+    },
+    {
+      "sku": "VES02-GRI-M",
+      "stock": 0,
+      "minimo": 5,
+      "faltante": 5,
+      "costo_reposicion": "181.45"
+    },
+    {
+      "sku": "CAM01-ROJ-XL",
+      "stock": 1,
+      "minimo": 5,
+      "faltante": 4,
+      "costo_reposicion": "43.08"
+    },
+    {
+      "sku": "CHA05-BEI-S",
+      "stock": 1,
+      "minimo": 5,
+      "faltante": 4,
+      "costo_reposicion": "83.88"
+    },
+    {
+      "sku": "CMS03-VER-S",
+      "stock": 2,
+      "minimo": 5,
+      "faltante": 3,
+      "costo_reposicion": "57.51"
+    },
+    {
+      "sku": "FAL03-BEI-XS",
+      "stock": 2,
+      "minimo": 5,
+      "faltante": 3,
+      "costo_reposicion": "34.65"
+    },
+    {
+      "sku": "PAN02-ROJ-L",
+      "stock": 2,
+      "minimo": 5,
+      "faltante": 3,
+      "costo_reposicion": "73.47"
+    },
+    {
+      "sku": "VES05-BLA-XS",
+      "stock": 2,
+      "minimo": 5,
+      "faltante": 3,
+      "costo_reposicion": "89.61"
+    },
+    {
+      "sku": "CMS04-BEI-M",
+      "stock": 7,
+      "minimo": 8,
+      "faltante": 1,
+      "costo_reposicion": "13.22"
+    }
+  ],
+  "R7_filas": 43,
+  "R8_nunca_ids": [
+    17,
+    18,
+    19,
+    20
+  ],
+  "R10_cancelados": 5
+}

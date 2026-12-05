@@ -1,0 +1,50 @@
+{
+  "origen": "https://github.com/enmanuelrc10-DA/JIGLEMA",
+  "commit_base": "416f0857d51f10b038aa3c6620f7432d430c0a30",
+  "originales_verificados": 18,
+  "estado_sql_server": "PASS: ejecucion real SQL Server 2019 Developer, 2026-12-05",
+  "archivos": [
+    {
+      "ruta": "Documentacion/README_reportes.md",
+      "sha256": "be967bd450975dcc231f830fb0a12a5688a9794ce4f1d273d3e1d39a35a8ab54"
+    },
+    {
+      "ruta": "Documentacion/referencia_carga_05.json",
+      "sha256": "fd28335d7e751781b432019ffab2ca54b8e664dd73f3902b70f21872f1b0e79f"
+    },
+    {
+      "ruta": "Evidencias/ESTADO_VALIDACION.md",
+      "sha256": "c15d8fa57baac11dbb688c986f8871ca6b1c543224868c3d6807c6fb51b17f82"
+    },
+    {
+      "ruta": "SQL/SQL_Server/06_reportes_comerciales.sql",
+      "sha256": "2e447c92e20f3d5f1188b377506b23d19f50b24f5cb3711ae08f8c3fe874937d"
+    },
+    {
+      "ruta": "SQL/SQL_Server/07_pruebas_reportes.sql",
+      "sha256": "2318fefd6ed716b969596d5b8604f2c848e52fabfee571c660afe28ffee2fe60"
+    },
+    {
+      "ruta": "SQL/SQL_Server/07b_casos_limite_reportes.sql",
+      "sha256": "9e289028089f6ab3fac9b2ac3e2b9336ca3a13b5199bffc78558f07d456308b7"
+    },
+    {
+      "ruta": "SQL/SQL_Server/07c_ejemplos_EXEC_reportes.sql",
+      "sha256": "fefd896e2cee7ffbe1d84e3504ead4f1774b95de5a2383222acf1b280d07a9f3"
+    },
+    {
+      "ruta": "SQL/SQL_Server/08_validacion_sqlserver.py",
+      "sha256": "400fc49dc1b4b97c45ba67b61b1e1f7bd0d1c5ea6ea53a6eb4a0458a4e40ba3e"
+    },
+    {
+      "ruta": ".github/workflows/validacion-sql.yml",
+      "sha256": "c4027d88121eb0e5edd2f3f17068b60aec7af210320ceaaa193a386a5d703383"
+    },
+    {
+      "ruta": "Evidencias/JIGLEMA-ejecucion-SQL-2.zip",
+      "sha256": "7d47e8698e4d98abc87bb01fcc3f29a6568e66421f48e350e9b91c19b20320dd"
+    }
+  ],
+  "commit_ejecutado": "5ef814ef9ccf40e955d6f14cc2bfc75b17f27957",
+  "ejecucion": "https://github.com/enmanuelrc10-DA/JIGLEMA/actions/runs/47490457220"
+}
