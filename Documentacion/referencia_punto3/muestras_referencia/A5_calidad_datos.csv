@@ -1,0 +1,7 @@
+Control,Evaluados,Incidencias,Porcentaje
+SKU duplicado,130,0,0.0000
+Producto con categoria ausente,50,0,0.0000
+Total de pedido que no concilia,36,0,0.0000
+Stock negativo,130,0,0.0000
+Stock que no concilia con movimientos,130,0,0.0000
+Pedido valido sin lineas,31,0,0.0000

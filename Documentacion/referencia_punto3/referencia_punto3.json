@@ -1,0 +1,355 @@
+{
+  "advertencia": "REFERENCIA INDEPENDIENTE calculada desde el script 05 con Python Decimal; NO es evidencia de ejecucion T-SQL. Regenerar las muestras CSV desde SQL Server.",
+  "A1": {
+    "filas": 112,
+    "ingreso_neto": "7231.13",
+    "unidades": 175,
+    "claves_repetidas": 0
+  },
+  "A2_2026": {
+    "filas": 120,
+    "ingreso_neto": "7231.13",
+    "unidades": 175,
+    "filas_con_ventas": 68,
+    "marzo_unidades": 0
+  },
+  "A3": {
+    "2026-02-08": {
+      "clientes": 10,
+      "sin_compras": 6,
+      "pedidos": 4,
+      "monto": "485.50",
+      "detalle": {
+        "1": [
+          24,
+          1,
+          "183.00"
+        ],
+        "2": [
+          null,
+          0,
+          "0.00"
+        ],
+        "3": [
+          0,
+          1,
+          "86.00"
+        ],
+        "4": [
+          28,
+          1,
+          "124.50"
+        ],
+        "5": [
+          null,
+          0,
+          "0.00"
+        ],
+        "6": [
+          null,
+          0,
+          "0.00"
+        ],
+        "7": [
+          null,
+          0,
+          "0.00"
+        ],
+        "8": [
+          null,
+          0,
+          "0.00"
+        ],
+        "9": [
+          25,
+          1,
+          "92.00"
+        ],
+        "10": [
+          null,
+          0,
+          "0.00"
+        ]
+      }
+    },
+    "2026-06-30": {
+      "clientes": 16,
+      "sin_compras": 4,
+      "pedidos": 13,
+      "monto": "3211.50",
+      "detalle": {
+        "1": [
+          166,
+          1,
+          "183.00"
+        ],
+        "2": [
+          85,
+          1,
+          "177.00"
+        ],
+        "3": [
+          141,
+          1,
+          "469.50"
+        ],
+        "4": [
+          170,
+          1,
+          "124.50"
+        ],
+        "5": [
+          14,
+          1,
+          "87.50"
+        ],
+        "6": [
+          44,
+          2,
+          "293.50"
+        ],
+        "7": [
+          15,
+          1,
+          "255.50"
+        ],
+        "8": [
+          null,
+          0,
+          "0.00"
+        ],
+        "9": [
+          167,
+          1,
+          "92.00"
+        ],
+        "10": [
+          81,
+          1,
+          "368.50"
+        ],
+        "11": [
+          49,
+          1,
+          "183.00"
+        ],
+        "12": [
+          38,
+          1,
+          "579.50"
+        ],
+        "13": [
+          null,
+          0,
+          "0.00"
+        ],
+        "14": [
+          17,
+          1,
+          "398.00"
+        ],
+        "17": [
+          null,
+          0,
+          "0.00"
+        ],
+        "18": [
+          null,
+          0,
+          "0.00"
+        ]
+      }
+    },
+    "2026-12-31": {
+      "clientes": 20,
+      "sin_compras": 4,
+      "pedidos": 31,
+      "monto": "7231.13",
+      "detalle": {
+        "1": [
+          115,
+          3,
+          "590.50"
+        ],
+        "2": [
+          175,
+          2,
+          "345.00"
+        ],
+        "3": [
+          325,
+          1,
+          "469.50"
+        ],
+        "4": [
+          161,
+          2,
+          "362.50"
+        ],
+        "5": [
+          198,
+          1,
+          "87.50"
+        ],
+        "6": [
+          109,
+          3,
+          "622.00"
+        ],
+        "7": [
+          162,
+          2,
+          "746.00"
+        ],
+        "8": [
+          49,
+          2,
+          "336.85"
+        ],
+        "9": [
+          351,
+          1,
+          "92.00"
+        ],
+        "10": [
+          42,
+          2,
+          "385.07"
+        ],
+        "11": [
+          143,
+          2,
+          "557.50"
+        ],
+        "12": [
+          167,
+          2,
+          "704.50"
+        ],
+        "13": [
+          33,
+          3,
+          "479.57"
+        ],
+        "14": [
+          37,
+          2,
+          "515.14"
+        ],
+        "15": [
+          116,
+          1,
+          "241.50"
+        ],
+        "16": [
+          84,
+          2,
+          "696.00"
+        ],
+        "17": [
+          null,
+          0,
+          "0.00"
+        ],
+        "18": [
+          null,
+          0,
+          "0.00"
+        ],
+        "19": [
+          null,
+          0,
+          "0.00"
+        ],
+        "20": [
+          null,
+          0,
+          "0.00"
+        ]
+      }
+    }
+  },
+  "A4": {
+    "pares": 202,
+    "suma_pedidos": 203,
+    "pares_en_2_o_mas": 1,
+    "top": [
+      {
+        "SKU_A": "CMS03-BEI-L",
+        "SKU_B": "JEA02-GRI-S",
+        "PedidosConPar": 2
+      },
+      {
+        "SKU_A": "ACC01-BLA-Unica",
+        "SKU_B": "CAM04-BLA-L",
+        "PedidosConPar": 1
+      },
+      {
+        "SKU_A": "ACC01-BLA-Unica",
+        "SKU_B": "JEA02-BLA-XL",
+        "PedidosConPar": 1
+      },
+      {
+        "SKU_A": "ACC01-BLA-Unica",
+        "SKU_B": "JEA02-GRI-S",
+        "PedidosConPar": 1
+      },
+      {
+        "SKU_A": "ACC01-BLA-Unica",
+        "SKU_B": "VES04-NEG-S",
+        "PedidosConPar": 1
+      }
+    ]
+  },
+  "A5": [
+    {
+      "Control": "SKU duplicado",
+      "Evaluados": 130,
+      "Incidencias": 0,
+      "Porcentaje": "0.0000"
+    },
+    {
+      "Control": "Producto con categoria ausente",
+      "Evaluados": 50,
+      "Incidencias": 0,
+      "Porcentaje": "0.0000"
+    },
+    {
+      "Control": "Total de pedido que no concilia",
+      "Evaluados": 36,
+      "Incidencias": 0,
+      "Porcentaje": "0.0000"
+    },
+    {
+      "Control": "Stock negativo",
+      "Evaluados": 130,
+      "Incidencias": 0,
+      "Porcentaje": "0.0000"
+    },
+    {
+      "Control": "Stock que no concilia con movimientos",
+      "Evaluados": 130,
+      "Incidencias": 0,
+      "Porcentaje": "0.0000"
+    },
+    {
+      "Control": "Pedido valido sin lineas",
+      "Evaluados": 31,
+      "Incidencias": 0,
+      "Porcentaje": "0.0000"
+    }
+  ],
+  "movimientos_totales": 286,
+  "powerbi_R3_2026_por_marca": {
+    "Costa Norte": "1059.50",
+    "Arenal": "929.00",
+    "Volcan Wear": "886.50",
+    "Pura Vida Denim": "853.70",
+    "Bosque Verde": "849.50",
+    "Montana Azul": "804.00",
+    "Rio Claro": "536.50",
+    "Selva Moda": "515.15",
+    "Urbano": "447.00",
+    "Cafe Tropical": "350.28"
+  }
+}
