@@ -62,25 +62,11 @@ JIGLEMA/
 - Integrante 2: Jimena Bolanos
 - Integrante 3: Emmanuel Ramirez
 
-## 7. Estado del desarrollo
+## 7. Ejecucion
 
-El proyecto se encuentra en desarrollo.
-
-Avances realizados:
-
-- Definición del negocio y sus reglas.
-- Diseño del modelo relacional.
-- Elaboración del diccionario de datos.
-- Creación de 19 tablas en SQL Server.
-- Implementación de relaciones y restricciones de integridad.
-- Creación de cuatro índices no agrupados.
-- Pruebas iniciales de ejecución de consultas mediante los índices.
-
-## 8. Organización del trabajo
-
-El desarrollo se organiza mediante scripts SQL, documentación técnica, pruebas de funcionamiento, una aplicación de consulta y administración, y reportes de análisis de datos.
-
-Los avances se registran mediante Git y GitHub para mantener un historial de cambios y facilitar la colaboración entre los integrantes.
-
+- Para configurar la base de datos, dirígete a SQL y ejecuta los scripts siguiendo el orden especificado en los archivos SQL. Todos los archivos incluyen una documentación exhaustiva, elaborada con el apoyo de inteligencia artificial.
+- Para configurar Power BI, sigue las instrucciones que aparecen en el archivo «ReadMe» ubicado en esta carpeta; deberás crear tu propia versión de solo lectura y conceder acceso al entorno de Power BI indicado aquí.
+- La documentación contiene toda la información relevante sobre la base de datos y las pruebas, mientras que la sección de «evidencias» incluye detalles adicionales pertinentes; todo ello ha sido generado con la ayuda de inteligencia artificial.
+- La sección de "evidencias" contiene los informes analíticos y la documentación de las extracciones realizadas en el ámbito de la ciencia de datos.
 
 **JIGLEMA — Proyecto académico de análisis de datos y gestión de comercio electrónico.**
