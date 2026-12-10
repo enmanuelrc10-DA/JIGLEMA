@@ -1,0 +1,18 @@
+# Copiar este archivo como .streamlit/secrets.toml (dentro de la carpeta Aplicacion)
+# y completar los datos. .streamlit/secrets.toml esta en .gitignore: NO subirlo.
+[sqlserver]
+servidor = "localhost\\SQLEXPRESS"     # resultado de SELECT @@SERVERNAME
+base_datos = "JIGLEMA"
+driver = "ODBC Driver 18 for SQL Server"  # o "ODBC Driver 17 for SQL Server"
+
+# Opcion A: usuario SQL con permisos minimos (crear_usuario_app.sql)
+autenticacion_windows = "false"
+usuario = "app_jiglema"
+contrasena = "COLOCAR_AQUI_LA_CLAVE_LOCAL"
+
+# Opcion B: autenticacion de Windows (poner "true" y dejar usuario/contrasena)
+# autenticacion_windows = "true"
+
+# Desarrollo local con certificado autofirmado
+encrypt = "yes"
+trust_server_certificate = "yes"
