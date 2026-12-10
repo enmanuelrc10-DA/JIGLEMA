@@ -1,4 +1,11 @@
 # JIGLEMA
+
+Integrantes del proyecto
+
+- Integrante 1: Glenda Rosales
+- Integrante 2: Jimena Bolanos
+- Integrante 3: Emmanuel Ramirez
+
 ### Sistema de gestión para un comercio electrónico de ropa
 
 <p align="center">
@@ -64,11 +71,5 @@ JIGLEMA/
 ├── Evidencias/
 └── README.md
 ```
-
-## 6. Integrantes del proyecto
-
-- Integrante 1: Glenda Rosales
-- Integrante 2: Jimena Bolanos
-- Integrante 3: Emmanuel Ramirez
 
 **JIGLEMA — Proyecto académico de análisis de datos y gestión de comercio electrónico.**
