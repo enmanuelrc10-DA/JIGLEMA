@@ -4,7 +4,7 @@
 <p align="center">
   <img src="./SQL/Jiglema_%20Moda%20Tropical%20Costarricense.png"
        alt="Logo JIGLEMA"
-       width="350">
+       width="150">
 </p>
 
 ## 0. Ejecucion
