@@ -1,1 +1,0 @@
-ejecutar en orden del numeroq ue aparece en el de primero del 1 a 19
