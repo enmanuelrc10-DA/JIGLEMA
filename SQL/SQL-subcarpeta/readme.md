@@ -13,9 +13,10 @@ Para crear la base de datos correctamente, se deben ejecutar los archivos SQL en
 7. `07`
 8. `08`
 9. `12`
-10. `20`
+10. `20` --- Debe ejecutarse punto por punto y por separado, se recomienda no ejecutar de nuevo la creación de los sp, ya que estos son solo de prueba
 
 **Importante:** Es necesario respetar el orden indicado para garantizar la correcta creación de las tablas, relaciones, procedimientos y demás objetos de la base de datos.
+
 
 ## Carpeta Otros
 
