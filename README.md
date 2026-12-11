@@ -16,7 +16,7 @@ Integrantes del proyecto
 
 ## 0. Ejecucion
 
-- Para configurar la base de datos, dirígase a la carpeta de a SQL y ejecutee los scripts siguiendo el orden especificado en los archivos SQL. Todos los archivos incluyen una documentación exhaustiva, elaborada con el apoyo de inteligencia artificial para que pueda entender cada procedimiento.
+- Para configurar la base de datos, dirígase a la carpeta de a SQL y ejecute los scripts siguiendo el orden especificado en el readme. Todos los archivos incluyen una documentación exhaustiva, elaborada con el apoyo de inteligencia artificial para que pueda entender cada procedimiento.
 - Para configurar Power BI, sigue las instrucciones que aparecen en el archivo «ReadMe» ubicado en esa carpeta (Power Bi); deberás crear tu propia versión de solo lectura y conceder acceso al entorno de Power BI indicado aquí.
 - Para correr el app, seguir las instrucciones del readme del apartado de aplicacion.
 - La documentación contiene toda la información relevante sobre la base de datos y las pruebas, mientras que la sección de «evidencias» incluye detalles adicionales pertinentes; todo ello ha sido generado con la ayuda de inteligencia artificial.
